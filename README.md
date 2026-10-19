@@ -1,9 +1,9 @@
-Welcome to the wazuh-log-analysis-lab wiki!
-## 🧪 Project Objective
-This laboratory project demonstrates the deployment, configuration, and optimization of an enterprise-grade SIEM platform. By installing **Wazuh on an Ubuntu Server environment**, this lab showcases real-time log collection, custom security rule writing, and actionable security telemetry analysis across heterogeneous endpoints (Linux & Windows).
+# Wazuh SIEM Home Lab | Detection Engineering & Log Analysis
 
-## 🎯 Key Capabilities Demonstrated
-* **Automated Architecture Deployment:** Full setup of the Wazuh Indexer, Server, and Dashboard on an Ubuntu system.
-* **Custom Detection Engineering:** Development of custom XML rulesets to escalate persistent network layer threats and account modifications.
-* **Cross-Platform Telemetry:** Ingestion of Linux syslog authentication records alongside Windows security event channels.
-* **Threat Validation:** Pipeline analysis verifying rule evaluation performance using CLI testing utilities.
+Home SOC lab built on Ubuntu Server with Wazuh, monitoring Ubuntu and
+Windows 11 endpoints. I wrote custom detection rules for SSH brute force
+and web reconnaissance, tested them with simulated attacks, and mapped
+them to MITRE ATT&CK.
+
+**Skills demonstrated:** SIEM deployment, log collection, custom rule
+writing, alert triage, MITRE ATT&CK mapping, Linux administration.
