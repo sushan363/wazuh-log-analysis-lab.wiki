@@ -5,5 +5,5 @@ This laboratory project demonstrates the deployment, configuration, and optimiza
 ## 🎯 Key Capabilities Demonstrated
 * **Automated Architecture Deployment:** Full setup of the Wazuh Indexer, Server, and Dashboard on an Ubuntu system.
 * **Custom Detection Engineering:** Development of custom XML rulesets to escalate persistent network layer threats and account modifications.
-* **Cross-Platform Telemetry:** Ingestion of Linux syslog authentication records alongside Windows security event channels (`EventID 4722`).
+* **Cross-Platform Telemetry:** Ingestion of Linux syslog authentication records alongside Windows security event channels.
 * **Threat Validation:** Pipeline analysis verifying rule evaluation performance using CLI testing utilities.
