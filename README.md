@@ -59,7 +59,7 @@ Ensure your Ubuntu OS firewall allows the following ingress connections to coord
 
 ***
 
-▶ Proceed to the next section: [[2. Wazuh Manager Installation Step-by-Step]]
+
 # 2. Wazuh Manager Installation Step-by-Step
 
 Follow these commands chronologically to install a resilient instance of the All-in-One central indexing configuration onto your designated Ubuntu host.
@@ -100,7 +100,6 @@ sudo systemctl status wazuh-dashboard
 
 ***
 
-▶ Proceed to the next section: [[3. Configuring Telemetry Ingestion]]
 # 3. Configuring Telemetry Ingestion
 
 To feed your SIEM engine data, you must map the data ingestion collection configurations across your monitored systems.
@@ -128,7 +127,7 @@ When installing an agent onto a Windows machine, the agent config maps directly 
 
 ***
 
-▶ Proceed to the next section: [[4. Detection Engineering (Custom XML Rules)]]
+
 # 4. Detection Engineering (Custom XML Rules)
 
 Wazuh manages threat isolation rules inside the local engine path at `/var/ossec/etc/rules/local_rules.xml`. 
@@ -186,7 +185,7 @@ sudo systemctl restart wazuh-manager
 
 ***
 
-▶ Proceed to the next section: [[5. Logtest Validation & Verification]]
+
 # 5. Logtest Validation & Verification
 
 Wazuh features a built-in terminal validation engine named `wazuh-logtest`. This tool allows engineers to pass text strings through the active parsing libraries without needing to execute a live attack tool against protected production assets.
